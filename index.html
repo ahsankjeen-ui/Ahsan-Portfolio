@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f8f8f3" />
+    <title>Ahsan — Web Application Developer</title>
+    <meta
+      name="description"
+      content="Explore 35 interactive web projects across design, data, productivity, development and play."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="studio.js"></script>
+    <script defer src="projects.js"></script>
+  </head>
+  <body>
+    <header class="wrap">
+      <a href="#" class="brand"
+        ><span class="mark">A</span><b id="name">Ahsan</b></a
+      >
+      <nav>
+        <a href="#work">Projects</a><a href="#about">About</a
+        ><a class="gh" href="https://github.com/ahsankjeen-ui">GitHub ↗</a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <small
+            ><i></i> <span id="role">Web Application Developer</span></small
+          >
+          <h1>Useful tools.<br /><em>Clear design.</em></h1>
+          <p id="intro">
+            I design and develop web applications for education, data analysis
+            and creative work.
+          </p>
+          <a class="primary" href="#work">Explore 35 projects <span>↓</span></a>
+        </div>
+        <a
+          class="poster"
+          href="#p1"
+          aria-label="Open the interactive Waveform studio"
+          ><canvas id="hero" width="1080" height="760"></canvas
+          ><small>01 / Waveform</small><span>Try it ↗</span></a
+        >
+      </section>
+      <section id="work">
+        <div class="heading">
+          <h2>Project index <sup>35</sup></h2>
+          <input
+            type="search"
+            id="search"
+            placeholder="Search projects…"
+            aria-label="Search projects"
+          />
+        </div>
+        <div id="filters" role="group" aria-label="Category"></div>
+        <div id="gallery"></div>
+      </section>
+      <section id="about">
+        <small>About the work</small>
+        <h2 id="aboutTitle">From education to interaction.</h2>
+        <p id="bio">
+          My work includes GEFA, an education portal that brings university
+          search, applications and student support together. This portfolio
+          brings together 35 interactive projects built with HTML, CSS and
+          JavaScript. Each one runs in your browser.
+        </p>
+        <a href="https://github.com/ahsankjeen-ui" class="primary"
+          >My GitHub profile ↗</a
+        >
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>Project studio / 2026</span><a href="#">Back to top ↑</a>
+    </footer>
+    <dialog id="modal">
+      <div class="top">
+        <small id="number"></small
+        ><button id="close" aria-label="Close project">×</button>
+      </div>
+      <h2 id="title"></h2>
+      <p id="desc"></p>
+      <div id="app"></div>
+      <details class="notes">
+        <summary>Engineering notes</summary>
+        <p id="note"></p>
+      </details>
+      <div class="bottom">
+        <button id="prev">← Previous</button
+        ><button id="next">Next project →</button>
+      </div>
+    </dialog>
+  </body>
+</html>
